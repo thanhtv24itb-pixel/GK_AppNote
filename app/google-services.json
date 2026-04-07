@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "790038525089",
+    "project_id": "appnote0-cc7e0",
+    "storage_bucket": "appnote0-cc7e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790038525089:android:9f3107b490d19fbe66ece0",
+        "android_client_info": {
+          "package_name": "com.example.appnote"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHarQd3i9fboGZcWLOVZKAU2qhyxdtqbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
